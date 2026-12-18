@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Памятка для авторов официальных постов органов власти: формула поста, 10 правил с примерами «было — стало», замены канцелярских штампов и чек-лист перед публикацией.">
+<title>Официально, но понятно</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#17181a,#eef0f2);--mut:light-dark(#5c6066,#a9afb6);--acc:light-dark(#9e1b32,#ff6b84);--band:light-dark(#9e1b32,#5a0f1d);--tint:light-dark(#f6eef0,#23272b);--line:light-dark(#e4dfe1,#33383d);--was:light-dark(#fbeeee,#3a2326);--wasi:light-dark(#9b2c34,#ff9aa2);--now:light-dark(#e9f5ee,#1d3328);--nowi:light-dark(#1d6a40,#7fdaa6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,Arial,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:14px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:44px 0}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--band);color:#fff;padding:34px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(36px,6vw,52px);letter-spacing:-.01em}
+.hero p{font-size:clamp(17px,2vw,19px);max-width:34em;margin:14px 0 0;color:#f6e4e8}
+.hero .src{font-size:14px;color:#f1cfd6;margin-top:18px}
+.post{background:#fff;color:#17181a;border-radius:18px;padding:16px 18px 14px;box-shadow:0 18px 40px rgba(0,0,0,.25);font-size:16.5px;line-height:1.6}
+.post .ch{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.post .av{width:40px;height:40px;border-radius:50%;background:#2f6fb2;color:#fff;display:grid;place-items:center;font:600 15px Inter,sans-serif;flex:none}
+.post .nm{font-weight:600}.post .sub{font-size:13px;color:#6b7076}
+.post mark{background:#f6e3e7;color:inherit;border-radius:4px;padding:1px 3px}
+.post mark b{display:inline-grid;place-items:center;min-width:19px;height:19px;border-radius:50%;background:#9e1b32;color:#fff;font:600 11.5px Inter,sans-serif;margin-right:4px;vertical-align:2px}
+.post .meta{font-size:12.5px;color:#8a8f95;text-align:right;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;padding:0;list-style:none}
+.legend li{background:rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:5px 12px 5px 6px;font-size:14px;display:flex;align-items:center;gap:7px}
+.legend li b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#fff;color:#9e1b32;font-size:12px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+nav.links{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.links .wrap{display:flex;gap:6px;padding-top:8px;padding-bottom:8px;white-space:nowrap}
+nav.links a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:9px 12px;border-radius:8px}
+nav.links a:hover,nav.links a:focus-visible{background:var(--tint);outline:none}
+@media(max-width:900px){nav.links{position:static}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Официально, но понятно</h1>
+      <p>Памятка для всех, кто пишет от имени органа власти: как сделать пост в мессенджере понятным с первого прочтения и не потерять доверие читателя.</p>
+      <div class="src">Основана на анализе 60 постов трёх официальных Telegram-каналов и опросе 17 читателей (декабрь 2026 г.)</div>
+    </div>
+    <figure style="margin:0">
+      <div class="post" aria-label="Пример поста, написанного по формуле">
+        <div class="ch"><div class="av">АР</div><div><div class="nm">Администрация района</div><div class="sub">официальный канал · пример</div></div></div>
+        <mark><b>1</b>Администрация района:</mark> <mark><b>3</b>с 20 декабря на улице Центральной</mark> <mark><b>2</b>временно ограничат движение — ремонтируют дорогу.</mark> Так безопаснее для водителей и пешеходов. <mark><b>4</b>Поедете по этой улице — выберите объезд заранее.</mark> <mark><b>5</b>Схема объезда — по ссылке.</mark>
+        <div class="meta">пример составлен авторами памятки</div>
+      </div>
+      <ol class="legend" id="formula">
+        <li><b>1</b>Кто сообщает</li><li><b>2</b>Что меняется</li><li><b>3</b>Когда и где</li><li><b>4</b>Что делать вам</li><li><b>5</b>Где подробнее</li>
+      </ol>
+    </figure>
+  </div>
+</header>
+<nav class="links" aria-label="Разделы"><div class="wrap scroll">
+  <a href="#rules">10 правил</a><a href="#swaps">Замены</a><a href="#check">Чек-лист</a><a href="#readers">Что говорят читатели</a><a href="#about">Об исследовании</a>
+</div></nav>
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:20px}
+.head p{margin:0;color:var(--mut);max-width:40em}
+.switch{display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:500;min-height:44px}
+.switch input{appearance:none;width:46px;height:26px;border-radius:999px;background:var(--line);position:relative;cursor:pointer;margin:0;flex:none;transition:background .2s}
+.switch input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:left .2s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.switch input:checked{background:var(--acc)}.switch input:checked::after{left:23px}
+.switch input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+.rule{border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.rule h3{font-size:20px;display:flex;gap:10px;align-items:baseline}
+.rule h3 span{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg);font:600 15px Inter,sans-serif;position:relative;top:-2px}
+.why{color:var(--mut);margin:0;font-size:15.5px}
+.ex{border-radius:10px;padding:10px 12px;font-size:15.5px}
+.ex small{display:block;font-weight:600;font-size:13px;margin-bottom:3px}
+.ex cite{display:block;font-style:normal;font-size:13px;color:var(--mut);margin-top:4px}
+.was{background:var(--was)}.was small{color:var(--wasi)}
+.now{background:var(--now)}.now small{color:var(--nowi)}
+.reveal{display:none;align-self:flex-start;font:600 15px Inter,sans-serif;color:var(--nowi);background:var(--now);border:0;border-radius:10px;padding:11px 14px;min-height:44px;cursor:pointer}
+.reveal:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.train .rule:not(.open) .now{display:none}
+.train .rule:not(.open) .reveal{display:block}
+</style>
+<section id="rules"><div class="wrap">
+  <div class="head">
+    <div><h2>10 правил</h2><p>Каждое правило опирается на данные исследования. «Было» — цитаты из реальных постов, «стало» — наша редакция.</p></div>
+    <label class="switch"><input type="checkbox" id="train"> Режим тренировки: сначала перепишите сами</label>
+  </div>
+  <div class="grid" id="ruleGrid"></div>
+</div></section>
+
+<style>
+#swaps{background:var(--tint)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.swap{list-style:none;margin:0;padding:0}
+.swap li{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-size:16.5px}
+.swap li span:first-child{color:var(--wasi)}.swap li i{color:var(--mut);font-style:normal}.swap li span:last-child{color:var(--nowi);font-weight:600}
+.note{color:var(--mut);font-size:15px;margin-top:14px}
+</style>
+<section id="swaps"><div class="wrap cols">
+  <div>
+    <h2>Замены на каждый день</h2>
+    <p class="note" style="margin-top:0">Канцелярские обороты длиннее и не точнее простых слов. В муниципальном канале их оказалось 19,5 на 1000 слов, в федеральном — 2.</p>
+    <p class="note">В обращении к широкой аудитории «вы» пишется со строчной буквы: «Ответ вы найдёте в карточках», а не «Вы найдете».</p>
+  </div>
+  <ul class="swap" id="swapList"></ul>
+</div></section>
+
+<style>
+.checklist{list-style:none;margin:0;padding:0;max-width:760px}
+.checklist li{border-bottom:1px solid var(--line)}
+.checklist label{display:flex;gap:14px;align-items:flex-start;padding:13px 0;cursor:pointer;font-size:17px;min-height:44px}
+.checklist input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--acc);border-radius:6px;margin:1px 0 0;cursor:pointer;display:grid;place-items:center}
+.checklist input:checked{background:var(--acc)}
+.checklist input:checked::after{content:"";width:6px;height:11px;border:solid var(--bg);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.checklist input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.checklist input:checked+span{color:var(--mut);text-decoration:line-through}
+.progress{display:flex;align-items:center;gap:16px;margin-top:18px;flex-wrap:wrap}
+.bar{flex:1 1 220px;height:10px;border-radius:999px;background:var(--line);overflow:hidden;max-width:420px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .25s}
+.btn{font:600 15px Inter,sans-serif;background:none;color:var(--acc);border:2px solid var(--acc);border-radius:10px;padding:9px 16px;min-height:44px;cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+<section id="check"><div class="wrap">
+  <h2>Перед публикацией проверьте</h2>
+  <ul class="checklist" id="checkList"></ul>
+  <div class="progress"><strong id="done">Отмечено: 0 из 6</strong><div class="bar" aria-hidden="true"><i id="fill"></i></div><button class="btn" type="button" id="reset">Сбросить</button></div>
+</div></section>
+
+<style>
+#readers{background:var(--band);color:#fff}
+#readers h2{color:#fff}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:8px 0 34px}
+@media(max-width:760px){.figs{grid-template-columns:minmax(0,1fr)}}
+.fig strong{display:block;font:700 clamp(40px,6vw,56px)/1 "Inter Tight",Inter,sans-serif}
+.fig span{display:block;margin-top:8px;color:#f6e4e8;font-size:16.5px}
+.bars h3{font-size:20px;margin-bottom:12px}
+.brow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:12px;align-items:center;padding:6px 0;font-size:16px}
+.brow .t{background:rgba(255,255,255,.16);border-radius:6px;height:26px;overflow:hidden}
+.brow .t i{display:flex;align-items:center;justify-content:flex-end;height:100%;background:#fff;color:#9e1b32;font:600 14px Inter,sans-serif;padding-right:8px;border-radius:6px}
+@media(max-width:560px){.brow{grid-template-columns:minmax(0,1fr)}}
+.small{font-size:14px;color:#f1cfd6;margin-top:14px}
+</style>
+<section id="readers"><div class="wrap">
+  <h2>Читатели хотят «официально, но понятно»</h2>
+  <div class="figs">
+    <div class="fig"><strong>13 из 17</strong><span>выбрали стиль «официальный, но написанный простым и доступным языком»; «строго официальный» не выбрал никто</span></div>
+    <div class="fig"><strong>13 из 17</strong><span>положительно относятся к прямому обращению «вы», «вам», «для вас»</span></div>
+    <div class="fig"><strong>9 из 17</strong><span>больше доверяют официальному варианту сообщения, хотя более понятным упрощённый назвали 6, а официальный — 2</span></div>
+  </div>
+  <div class="bars"><h3>Что мешает читать официальные посты</h3><div id="barList"></div>
+  <p class="small">Опрос в Google Формах, 17 респондентов, данные на 18.12.2026; можно было выбрать несколько вариантов.</p></div>
+</div></section>
+
+<style>
+#about p{max-width:46em;color:var(--mut);margin:0 0 10px}
+#about a{color:var(--acc)}
+</style>
+<section id="about"><div class="wrap">
+  <h2>Об исследовании</h2>
+  <p>Памятка — продукт проектно-исследовательской работы В. А. Малафеевской и А. Пироговой «Официальный канал в Telegram: как органы власти говорят с гражданами в мессенджере» (РАНХиГС, дисциплина «Русский язык как государственный», 2026).</p>
+  <p>Материал: по 20 постов каналов «Минтруд России», «Мэр Москвы Сергей Собянин» и «Администрация Волгограда» за октябрь–ноябрь 2026 г.; опрос и эксперимент — 17 читателей. Рекомендация о написании «вы» — по материалам портала «Грамота.ру».</p>
+  <p>Печатная версия — двусторонний лист А4.</p>
+</div></section>
+
+<script>
+{
+const RULES=[
+ {t:'Главное — в первой строке',w:'Начинайте с того, что изменится, где и когда; причину и подробности дайте потом.',
+  a:'«В связи с ремонтом асфальтобетонного покрытия на перекрестке ул. Генерала Штеменко и пр. им. В.И. Ленина ограничивается движение транспортных средств в ночное время по Первой продольной магистрали путем частичного сужения проезжей части»',s:'Администрация Волгограда, 27.11.2026',
+  b:'С 27 по 30 ноября по ночам, с 20:00 до 6:00, на Первой продольной магистрали сузят проезжую часть: на перекрёстке ул. Генерала Штеменко и пр. им. В. И. Ленина ремонтируют асфальт. Объезд — по ул. Титова, Таращанцев, Еременко и пр. Металлургов.'},
+ {t:'Одно предложение — одна мысль',w:'Держите предложения в пределах 15–20 слов: длинные предложения мешают 6 читателям из 17.',
+  a:'«Такая мера позволяет обеспечить комфорт в социальных учреждениях, не дожидаясь официального старта отопительного сезона для жилого фонда, который по нормативам начинается позднее — после того, как среднесуточная температура воздуха в течение пяти дней задержится на отметке ниже +8 °C» (одно предложение из 37 слов)',s:'Администрация Волгограда, 01.10.2026',
+  b:'Так в школах, детских садах и больницах станет тепло ещё до отопительного сезона. Жилые дома по нормативам начинают отапливать позже — когда пять дней подряд среднесуточная температура держится ниже +8 °C.'},
+ {t:'Глагол вместо отглагольного существительного',w:'«Произвёл ремонт», «будет осуществляться подача» — лишние слова. Глагол короче и показывает, кто и что делает.',
+  a:'«Подача отопления в школы, детские сады и медицинские учреждения и другие социальные учреждения будет осуществляться по заявкам от их руководителей»',s:'Администрация Волгограда, 01.10.2026',
+  b:'Тепло в школы, детские сады, больницы и другие социальные учреждения дадут по заявке их руководителей.'},
+ {t:'Говорите с читателем на «вы» и прямо скажите, что делать',w:'13 из 17 читателей — за обращение на «вы». В тексте для широкой аудитории «вы» пишется со строчной буквы.',
+  a:'«Подача сигнала „Внимание всем!“ (включение электросирен) означает необходимость включить телевизоры и радиоприемники»',s:'Администрация Волгограда, 08.10.2026',
+  b:'Услышали сирену «Внимание всем!»? Включите телевизор или радио: по ним передадут сообщение.'},
+ {t:'Сохраняйте приметы официальности',w:'В эксперименте упрощённый текст поняли лучше, а доверяли больше официальному: в упрощённом не сказано, кто принял решение и зачем. Называйте автора решения, цель, точные сроки и адреса.',
+  a:'«С 20 декабря на улице Центральной временно ограничат движение из-за ремонта дороги. Если вы планируете поездку по этой улице, заранее выберите другой маршрут»',s:'упрощённый вариант из нашего эксперимента',
+  b:'Администрация района: с 20 декабря на улице Центральной временно ограничат движение — ремонтируют дорогу. Так безопаснее для водителей и пешеходов. Поедете по этой улице — выберите объезд заранее, схема — по ссылке.'},
+ {t:'Расшифровывайте сокращения и термины',w:'Термины мешают 8 читателям из 17, а сокращения есть во всех трёх каналах: ТСР, ФОИВ, МКД, УК, ЕДЦ, БПЛА.',
+  a:'«Процесс приобретения ТСР с помощью электронного сертификата похож на простую покупку на маркетплейсе»',s:'Минтруд России, 26.10.2026',
+  b:'Купить технические средства реабилитации (ТСР) по электронному сертификату так же просто, как обычный товар на маркетплейсе.'},
+ {t:'Заменяйте канцелярские штампы простыми словами',w:'В муниципальном канале — 19,5 штампа на 1000 слов, в федеральном — 2. Точность от замены не страдает.',
+  a:'«Ремонт искусственного сооружения организован в рамках национального проекта „Инфраструктура для жизни“»',s:'Администрация Волгограда, 23.10.2026',
+  b:'Мост ремонтируют по национальному проекту «Инфраструктура для жизни».'},
+ {t:'Длинные перечни и реквизиты — в ссылку или файл',w:'Большой объём текста — самая частая трудность: её назвали 10 читателей из 17.',
+  a:'Пост о парковочных разрешениях: после инструкции — 11 строк реквизитов для оплаты (БИК, ИНН, КБК, ОКТМО и др.)',s:'Администрация Волгограда, 20.10.2026',
+  b:'Стоимость — 3000 рублей в год. Реквизиты для оплаты и бланк заявления — по ссылке.'},
+ {t:'Эмодзи — в меру и только для навигации, без сленга',w:'Для 5 читателей из 17 всё «зависит от количества эмодзи и темы», сленг снижает доверие у 5 из 17. Хватит 1–3 значков-указателей; в сообщениях об угрозах эмодзи не нужны.',
+  a:'11 эмодзи в одном посте: 🏆 🚀 🎖️ 🤝 🥇📌 🥈📌 🥉📌 👏',s:'Минтруд России, 02.10.2026',
+  b:'📍 Место: ВДНХ, павильон 57 · 📆 Даты: 9 и 10 декабря · 📲 Регистрация — по ссылке'},
+ {t:'Оставьте обратную связь',w:'Читатели просили, чтобы власть отвечала им в комментариях. Укажите, куда писать и где подробности.',
+  a:'«Более подробная информация размещена на официальном сайте администрации Волгограда» (ссылки в посте нет)',s:'Администрация Волгограда, 11.11.2026',
+  b:'Подробнее — на сайте администрации (ссылка). Если дома холодно, звоните в свою управляющую компанию или в единый диспетчерский центр: 333-134.'}
+];
+const SWAPS=[['в целях обеспечения…','чтобы…'],['в связи с ремонтом','из-за ремонта'],['осуществляется подача','подают'],['в рамках проекта','по проекту'],['является','это'],['данный','этот'],['при наличии свободных мест','если есть места'],['необходимо обратиться','обратитесь']];
+const CHECKS=['Из первой строки ясно, что случилось и кого это касается','Есть даты, время и адрес','Ясно, что делать читателю','Нет предложений длиннее 20 слов','Все сокращения расшифрованы','Названо, кто принял решение, и где подробности'];
+const BARS=[['Большой объём текста',10],['Специальная терминология',8],['Отсутствие конкретной информации',7],['Сложные и длинные предложения',6],['Канцеляризмы',5]];
+const grid=document.getElementById('ruleGrid');
+grid.innerHTML=RULES.map((r,i)=>`<article class="rule" id="r${i+1}"><h3><span>${i+1}</span>${r.t}</h3><p class="why">${r.w}</p><div class="ex was"><small>Было</small>${r.a}<cite>${r.s}</cite></div><button class="reveal" type="button" data-i="${i+1}">Показать, как лучше</button><div class="ex now"><small>Стало</small>${r.b}</div></article>`).join('');
+grid.addEventListener('click',e=>{const b=e.target.closest('.reveal');if(b)b.closest('.rule').classList.add('open')});
+const train=document.getElementById('train');
+const setTrain=()=>{grid.classList.toggle('train',train.checked);if(!train.checked)grid.querySelectorAll('.rule.open').forEach(r=>r.classList.remove('open'))};
+train.addEventListener('change',setTrain);
+document.getElementById('swapList').innerHTML=SWAPS.map(([a,b])=>`<li><span>${a}</span><i>→</i><span>${b}</span></li>`).join('');
+const list=document.getElementById('checkList');
+list.innerHTML=CHECKS.map((c,i)=>`<li><label><input type="checkbox" id="c${i+1}"><span>${c}</span></label></li>`).join('');
+const upd=()=>{const n=list.querySelectorAll('input:checked').length;document.getElementById('done').textContent=`Отмечено: ${n} из ${CHECKS.length}`;document.getElementById('fill').style.width=(100*n/CHECKS.length)+'%'};
+list.addEventListener('change',upd);
+document.getElementById('reset').addEventListener('click',()=>{list.querySelectorAll('input').forEach(i=>i.checked=false);upd()});
+document.getElementById('barList').innerHTML=BARS.map(([t,v])=>`<div class="brow"><span>${t}</span><div class="t"><i style="width:${Math.round(100*v/17)}%">${v} из 17</i></div></div>`).join('');
+setTrain();upd();
+}
+</script>
+</body>
+</html>
